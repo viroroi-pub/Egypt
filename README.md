@@ -8,7 +8,7 @@ Parametric reconstruction framework for the Fourth Dynasty pyramids of Khufu (G1
 
 ## 📊 Metadata & Citation
 
-**Version:** v1.0.15<br>
+**Version:** v1.0.19<br>
 **Dataset DOI:** [https://doi.org/10.5281/zenodo.16732345](https://doi.org/10.5281/zenodo.16732345)<br>
 **Author:** Vicente Luis Rosell Roig (ORCID: 0009-0003-8857-9706)  
 **Affiliation:** Independent Researcher; PhD in Pattern Recognition, Artificial Intelligence and Computer Graphics, Universitat Politècnica de València (UPV), Spain.  
@@ -69,7 +69,7 @@ For comparisons, match the payload, working calendar and course range. The Spira
 
 ## 📑 Changelog
 
-* **v1.0.15** – Added ZigZag and Lehner, course-by-course embankment estimates and direct GPU instancing. Improved numerical precision and refined both fixed and adaptive headway calculations.
+* **v1.0.19** – Added ZigZag and Lehner, course-by-course embankment estimates and direct GPU instancing. Improved numerical precision and refined both fixed and adaptive headway calculations.
 * **v1.0.14** – Khafre updates.
 * **v1.0.11** – Added code updates.
 * **v1.0.10** – Added code updates.

@@ -41,6 +41,7 @@ public class PyramidGUIController : MonoBehaviour
     private string orbitSpeedStr, orbitDistFactorStr, orbitHeightFactorStr;
     private string stephenFeasibleTransitionHeightStr, stephenLanesBelowTransitionStr, stephenLanesAboveTransitionStr;
     private string massBlockStr, haulingMassPerTripStr;
+    private string lehnerInitialSlopeStr, lehnerWestSlopeStr, lehnerMidSlopeStr, lehnerFinalSlopeStr;
 
     private Vector2 scrollPosition; // For the scrollbar
     private bool showGUI = true; // To toggle GUI visibility
@@ -317,6 +318,13 @@ public class PyramidGUIController : MonoBehaviour
         DrawLabeledTextField("Transition Height (m)", ref stephenFeasibleTransitionHeightStr);
         DrawLabeledTextField("Lanes Below (<=71m)", ref stephenLanesBelowTransitionStr);
         DrawLabeledTextField("Lanes Above (>71m)", ref stephenLanesAboveTransitionStr);
+
+        GUILayout.Space(10);
+        GUILayout.Label("Lehner Ramp Turn Slopes (°)", subHeaderStyle);
+        DrawLabeledTextField("Initial Slope (Turn 0)", ref lehnerInitialSlopeStr);
+        DrawLabeledTextField("West Slope (Turn 1)", ref lehnerWestSlopeStr);
+        DrawLabeledTextField("Mid Slope (Turn 2)", ref lehnerMidSlopeStr);
+        DrawLabeledTextField("Final Slope (Turn 3+)", ref lehnerFinalSlopeStr);
     }
 
     private void DrawGraniteSettings()
@@ -548,6 +556,11 @@ public class PyramidGUIController : MonoBehaviour
         if (int.TryParse(stephenLanesBelowTransitionStr, out int slbt)) generatePyramid.stephenLanesBelowTransition = slbt;
         if (int.TryParse(stephenLanesAboveTransitionStr, out int slat)) generatePyramid.stephenLanesAboveTransition = slat;
 
+        if (float.TryParse(lehnerInitialSlopeStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float lis)) generatePyramid.lehnerInitialSlope = lis;
+        if (float.TryParse(lehnerWestSlopeStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float lws)) generatePyramid.lehnerWestSlope = lws;
+        if (float.TryParse(lehnerMidSlopeStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float lms)) generatePyramid.lehnerMidSlope = lms;
+        if (float.TryParse(lehnerFinalSlopeStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float lfs)) generatePyramid.lehnerFinalSlope = lfs;
+
         if (float.TryParse(percentageStraightRampPositionStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float psrp)) generatePyramid.percentageStraightRampPosition = psrp;
         if (float.TryParse(maxHeightStraightRampStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float mhsr)) generatePyramid.MaxHeightStraightRamp = mhsr;
         if (float.TryParse(straightRampInclinationStr, NumberStyles.Any, CultureInfo.InvariantCulture, out float sri)) generatePyramid.StraightRampInclination = sri;
@@ -645,6 +658,11 @@ public class PyramidGUIController : MonoBehaviour
         stephenFeasibleTransitionHeightStr = generatePyramid.stephenFeasibleTransitionHeight.ToString("F2", CultureInfo.InvariantCulture);
         stephenLanesBelowTransitionStr = generatePyramid.stephenLanesBelowTransition.ToString();
         stephenLanesAboveTransitionStr = generatePyramid.stephenLanesAboveTransition.ToString();
+
+        lehnerInitialSlopeStr = generatePyramid.lehnerInitialSlope.ToString("F2", CultureInfo.InvariantCulture);
+        lehnerWestSlopeStr = generatePyramid.lehnerWestSlope.ToString("F2", CultureInfo.InvariantCulture);
+        lehnerMidSlopeStr = generatePyramid.lehnerMidSlope.ToString("F2", CultureInfo.InvariantCulture);
+        lehnerFinalSlopeStr = generatePyramid.lehnerFinalSlope.ToString("F2", CultureInfo.InvariantCulture);
 
         percentageStraightRampPositionStr = generatePyramid.percentageStraightRampPosition.ToString("F2", CultureInfo.InvariantCulture);
         maxHeightStraightRampStr = generatePyramid.MaxHeightStraightRamp.ToString("F2", CultureInfo.InvariantCulture);

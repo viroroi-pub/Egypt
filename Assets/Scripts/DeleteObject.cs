@@ -29,6 +29,11 @@ public class DeleteObject : MonoBehaviour
                     }
                 }
 
+                // Skip blocks already processed by another trigger or collider.
+                if (generatePyramid != null && decreaseBlocks &&
+                    !generatePyramid.TryRegisterDeletedBlock(other.gameObject))
+                    return;
+
                 if (deleteObject)
                     Destroy(other.gameObject);
                 else
@@ -57,6 +62,11 @@ public class DeleteObject : MonoBehaviour
                             generatePyramid.lastRampMidPoint = other.transform.position;
                         }
                     }
+
+                    // Skip blocks already processed by another trigger or collider.
+                    if (generatePyramid != null && decreaseBlocks &&
+                        !generatePyramid.TryRegisterDeletedBlock(other.gameObject))
+                        return;
 
                     if (deleteObject)
                         Destroy(other.gameObject);

@@ -8,8 +8,8 @@ Parametric reconstruction framework for the Fourth Dynasty pyramids of Khufu (G1
 
 ## 📊 Metadata & Citation
 
-**Version:** v1.0.14   
-**DOI:** [https://doi.org/10.5281/zenodo.16732345](https://doi.org/10.5281/zenodo.16732345)  
+**Version:** v1.0.15<br>
+**Dataset DOI:** [https://doi.org/10.5281/zenodo.16732345](https://doi.org/10.5281/zenodo.16732345)<br>
 **Author:** Vicente Luis Rosell Roig (ORCID: 0009-0003-8857-9706)  
 **Affiliation:** Independent Researcher; PhD in Pattern Recognition, Artificial Intelligence and Computer Graphics, Universitat Politècnica de València (UPV), Spain.  
 
@@ -44,7 +44,13 @@ If you use this dataset or code, please cite:
 - Parapet-enhanced safety variant
 - Macro-terrace compatible version
 
-All methods implement identical physical parameters for direct comparative analysis.
+**Feasible and Spurred** – Both models by Stephen combine a straight approach with an upper spiral ramp.
+
+**ZigZag** – Alternating runs on one face connect through horizontal landings for 180° turns.
+
+**Lehner** – A straight approach leads to four wrapping segments with configurable slopes.
+
+For comparisons, match the payload, working calendar and course range. The Spiral model also supports the Dunham configuration with a 12.5% grade and a dedicated return ramp.
 
 ---
 
@@ -63,6 +69,7 @@ All methods implement identical physical parameters for direct comparative analy
 
 ## 📑 Changelog
 
+* **v1.0.15** – Added ZigZag and Lehner, course-by-course embankment estimates and direct GPU instancing. Improved numerical precision and refined both fixed and adaptive headway calculations.
 * **v1.0.14** – Khafre updates.
 * **v1.0.11** – Added code updates.
 * **v1.0.10** – Added code updates.
@@ -72,7 +79,7 @@ All methods implement identical physical parameters for direct comparative analy
 * **v1.0.1** – Initial Zenodo deposit, included Unity scenes and CSV tables.  
 * **v1.0.0** – Prototype release (internal use only).  
 
-All results in the npj Heritage Science submission can be reproduced exactly using the archived Unity project, CSV/Excel tables, and SimScale exports. Earlier versions remain available in the Zenodo record history for transparency
+All results in the published Khufu study can be reproduced exactly using the archived Unity project, CSV/Excel tables, and SimScale exports. Earlier versions remain available in the Zenodo record history for transparency
 
 ---
 
@@ -114,9 +121,7 @@ The framework now supports:
   `StraightRampYawAngle`,
   `MaxHeightStraightRamp`.
 
-These additions were developed to support the manuscript:
-
-*"Geometric compatibility assessment of the integrated edge-ramp model based on architectural traces in the pyramid of Khafre"*.
+These features support the [published Khafre study](https://www.nature.com/articles/s40494-026-03091-5) in *npj Heritage Science*.
 
 ---
 
@@ -175,7 +180,7 @@ All simulation scripts, block‑by‑row tables and the Unity scene are archived
 |                       | `DrawUntilRow`, `DrawOnlyRow`, `DrawRow`, `DrawBlocks`                                                            | Build up to a course, only a course, or a fixed number of outer layers.                          |
 |                       | `useKhafreCourseHeights`                                                                                          | Use the Khafre (G2) course-height model instead of the default Khufu (G1) profile.               |
 | **Ramp modes**        | `Method16Ramp`, `Method8Ramp`, `Method4Ramp`, `Method2Ramp`, `MethodInsideRamp`                                   | Select 16/8/4/2 edge-ramps and inside/edge variant.                                              |
-|                       | `RampMethodType`                                                                                                  | Select alternative ramp families for comparative modelling.                                      |
+|                       | `rampMethod` (`RampMethodType`)                                                                                                  | Select alternative ramp families for comparative modelling.                                      |
 |                       | `directionRampsClockwise`                                                                                         | Controls clockwise or counter-clockwise progression of the helical ramp system.                  |
 | **Corner offsets**    | `HeightCornerInitialRamp`, `HeightCornerInitialRamp2`, `HeightCornerInitialRamp3`, `HeightCornerInitialRamp4`     | Independent starting elevations for each pyramid corner, allowing asymmetric bedrock conditions. |
 | **Adaptive ramps**    | `heightChangeRampConf`, `holeHeight2`, `holeWide2`                                                                | Change ramp aperture dimensions above a configurable elevation.                                  |
@@ -184,7 +189,7 @@ All simulation scripts, block‑by‑row tables and the Unity scene are archived
 |                       | `StraightRampInclination`, `useStraightRampInclination`, `StraightRampYawAngle`                                   | Straight-ramp inclination and orientation parameters.                                            |
 | **Spiral ramps**      | `MinHeightSpiralRamp`                                                                                             | Minimum elevation at which spiral-ramp configurations become active.                             |
 | **Visuals**           | `DrawWall`, `DrawFloor`, `DrawWoodenCyl`, `DrawEgyptians`, `DrawGranite`, `DrawCover`, `showRamps`, `halfPyramid` | Rendering toggles for inspection.                                                                |
-|                       | `blockManager`, `useGPUInstancing`                                                                                | GPU-instanced rendering and block management for large pyramid models.                           |
+|                       | `blockManager`, `useGPUInstancing`, `useDirectGPUInstancing`                                                                                | GPU-instanced rendering and block management for large pyramid models.                           |
 |                       | `FastConstructionEffect`, `PyramidLogisticsAnimator`                                                              | Construction and logistics animation systems.                                                    |
 | **Logging (CSV/TXT)** | `showInfoLevel`, `showInfoLevelTotal`, `showInfoLevelDec`, `showInfoRow`, `showInfoGranite`;                      |                                                                                                  |
 |                       | filenames: `csvitername`, `csvrowname`, `csvheadway`, `txtname`, `pyramid_granite`                                | Write iteration, per-row and headway summaries to `/persistentDataPath/…`                        |
@@ -238,10 +243,27 @@ ps.showInfoGranite = true;
 
 | File                         | Columns    
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| **pyramid_row.csv**          | Row;blocks;ramp inclination;Ramp length (m);Ramp length total (m);distance blocks (Km);distance blocks Ramp (Km);distance blocks Horiz (Km);Sum force blocks (MJ);Sum Vert. force blocks (MJ);Sum Horiz. force blocks (MJ);Vert. force blocks row (MJ);Horiz. force blocks row (MJ);Total force blocks row (MJ);% Decrement blocks;% increase Distance;% increase Force|
+| **pyramid.txt** | Simulation settings, course and iteration summaries, and model diagnostics |
+| **pyramid_row.csv**          | Row;blocks;ramp inclination;Ramp length (m);Ramp length total (m);ramp internal inclination iter;ramp height inclination iter;Ramp length (m) iter;distance blocks (Km);distance blocks Ramp (Km);distance blocks Horiz (Km);Sum force blocks (MJ);Sum Vert. force blocks (MJ);Sum Horiz. force blocks (MJ);Vert. force blocks row (MJ);Horiz. force blocks row (MJ);Total force blocks row (MJ);% Decrement blocks;% increase Distance;% increase Force|
 | **pyramid_iter.csv**         | Course;Height;blocks;Separation;New base size;Length;Ramp inclination;Start height;% total height;Ramp length (m)|
-| **pyramid_headway.csv**      | Row;blocks;up ramps;blocks per ramp;fixed headway(min);adaptative headway(min);total time(min);adaptative total time(min);total time(working years);adaptativive total time(working years)|
+| **pyramid_headway.csv**      | Row;blocks;up ramps;blocks per ramp;stone-hauling team;fixed headway(min);adaptative headway(min);total time(min);adaptative total time(min);total time(working years);adaptativive total time(working years)|
 | **pyramid_granite.csv**      | row;Percentage;Curse heigh(m);ramp slope(degrees);ramp distance(m);horiz distance(m);total blocks;total displacement time (h);setup time (h);total time (h);total (working years);pullers x blocks;total Work (MJ)|
+
+### Embankment reports
+
+Enable the matching Inspector option and keep `showInfoRow` enabled for fixed and adaptive headway estimates. Physical volume describes where the fill sits. Incremental volume describes when crews place it.
+
+| Method | Inspector option | CSV files |
+| --- | --- | --- |
+| Straight (including Arnold) | `exportStraightEmbankment` | `pyramid_embankment<suffix>.csv` |
+| Spiral (including Dunham) | `exportSpiralEmbankment` | `pyramid_embankment<suffix>.csv` |
+| Integrated | `exportIEREmbankment` | `pyramid_embankment_IER.csv` |
+| Feasible | `exportFeasibleEmbankment` | `pyramid_embankment_feasible.csv`, `pyramid_embankment_feasible_spiral.csv` |
+| Spurred | `exportSpurredEmbankment` | `pyramid_embankment_spurred_parts.csv`, `pyramid_embankment_spurred_straight.csv`, `pyramid_embankment_spurred_spiral.csv`, `pyramid_embankment_spurred_removal.csv` |
+| ZigZag | `exportZigZagEmbankment` | `pyramid_embankment_zigzag.csv` |
+| Lehner | `exportLehnerEmbankment` | `pyramid_embankment_Lehner.csv`, `pyramid_embankment_Lehner_removal.csv` |
+
+Straight and Spiral reuse the suffix of the row log. For example, `pyramid_row_G1.csv` produces `pyramid_embankment_G1.csv`. The `_removal.csv` files list dismantling operations in chronological order.
 
 ---
 
@@ -305,23 +327,22 @@ pip install -r requirements.txt
 
 ## 📚 Related Research
 
-### Published article
+### Published article – Khufu (Keops)
 
 Rosell Roig, V.L. (2026)
 
 *A computational framework for evaluating an edge-integrated,
 multi-ramp construction model of the Great Pyramid of Giza.*
 
-npj Heritage Science.
+*npj Heritage Science*, 7 March 2026. [DOI 10.1038/s40494-026-02405-x](https://doi.org/10.1038/s40494-026-02405-x)
 
-### Submitted manuscript
+### Published article – Khafre
 
 Rosell Roig, V.L. (2026)
 
-*Geometric compatibility assessment of the integrated edge-ramp model
-based on architectural traces in the Pyramid of Khafre.*
+*Geometric compatibility assessment of the integrated edge-ramp model based on architectural traces in Khafre’s pyramid.*
 
-Submitted to the journal.
+*npj Heritage Science*, 17 November 2026. [DOI 10.1038/s40494-026-03091-5](https://doi.org/10.1038/s40494-026-03091-5)
 
 ---
 

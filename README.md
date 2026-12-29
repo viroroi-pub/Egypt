@@ -293,6 +293,7 @@ The repository includes an **AdditionalData/** folder with the inputs/outputs us
 * **AdditionalData/Montecarlo/** — batches of parameter sweeps and simulation runs for ramp scenarios.
 * **AdditionalData/SimScale/** — exported project files/reports from SimScale runs used for cross‑checks.
 * **AdditionalData/Tables/** — CSV/Excel tables referenced in the manuscript (e.g., per‑row counts, headway summaries, Table 1–4 sources).
+* [Khufu ramp simulation results](AdditionalData/Tables/Khufu-Ramp-Tests/) — CSV and TXT logs by model, with fixed and adaptive headway estimates and embankment construction times where available.
 * **AdditionalData/Images/** — paper generated images.
 * **AdditionalData/Videos/** — paper timelapse videos: 1-Ramp, 4-Ramp and Adaptative Ramp System.
 

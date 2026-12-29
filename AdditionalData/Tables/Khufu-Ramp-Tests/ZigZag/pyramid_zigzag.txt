@@ -1,0 +1,268 @@
+Start with : Base size (m) = 230.36, Height (m) = 146.97
+Path wide (m) = 0, Separation (m) = 0
+Pyramid inclination (degrees) = 51.9143, Ramp inclination (degrees) = 7.5
+Pyramid inclination tangent : 1.276003, Ramp inclination tangent : 0.1316525
+Logistics - Default hauling mass (kg): 2267.96; megalith force per puller (N): 250.00
+Logistics - Dynamic Buffer (m) = 15, Sledge Length (m) = 3
+Logistics - Working Time = 10.4 h/day, 62.4 h/week
+Logistics - Speed (m/s) : Ramp = 0.15, Terrace = 0.2
+Level : 0 : Height : 26.98 : Block rows : 38, Separation : 21.14415, New base size : 188.0717, Length : 207.4732, Ramp inclination : 7.471953, Start height : 0, % total height : 0, Ramp length : 0
+Headway - Force per puller (N): 296.90
+  Row : 0, blocks : 32901, ramp inclination : 7.47, Length ramp : 0.00, distance blocks Km : 5971.263, force blocks (MJ): 26443.863
+  Row : 1, blocks : 32584, ramp inclination : 7.47, Length ramp : 5.46, distance blocks Km : 5960.075, force blocks (MJ): 26924.082, Decrement - blocks : 0.96 %, Distance : -0.19 %, Force : 1.82 %
+  Row : 2, blocks : 32269, ramp inclination : 7.47, Length ramp : 10.92, distance blocks Km : 5951.107, force blocks (MJ): 27404.968, Decrement - blocks : 0.97 %, Distance : -0.15 %, Force : 1.79 %
+  Row : 3, blocks : 31955, ramp inclination : 7.47, Length ramp : 16.38, distance blocks Km : 5944.525, force blocks (MJ): 27887.488, Decrement - blocks : 0.97 %, Distance : -0.11 %, Force : 1.76 %
+  Row : 4, blocks : 31642, ramp inclination : 7.47, Length ramp : 21.84, distance blocks Km : 5940.450, force blocks (MJ): 28372.392, Decrement - blocks : 0.98 %, Distance : -0.07 %, Force : 1.74 %
+  Row : 5, blocks : 31331, ramp inclination : 7.47, Length ramp : 27.30, distance blocks Km : 5986.433, force blocks (MJ): 28860.279, Decrement - blocks : 0.98 %, Distance : 0.77 %, Force : 1.72 %
+  Row : 6, blocks : 31022, ramp inclination : 7.47, Length ramp : 32.76, distance blocks Km : 5988.707, force blocks (MJ): 29351.640, Decrement - blocks : 0.99 %, Distance : 0.04 %, Force : 1.70 %
+  Row : 7, blocks : 30714, ramp inclination : 7.47, Length ramp : 38.22, distance blocks Km : 5993.758, force blocks (MJ): 29846.887, Decrement - blocks : 0.99 %, Distance : 0.08 %, Force : 1.69 %
+  Row : 8, blocks : 30407, ramp inclination : 7.47, Length ramp : 43.68, distance blocks Km : 6001.626, force blocks (MJ): 30346.367, Decrement - blocks : 1.00 %, Distance : 0.13 %, Force : 1.67 %
+  Row : 9, blocks : 30103, ramp inclination : 7.47, Length ramp : 49.14, distance blocks Km : 6012.336, force blocks (MJ): 30850.366, Decrement - blocks : 1.00 %, Distance : 0.18 %, Force : 1.66 %
+  Row : 10, blocks : 29799, ramp inclination : 7.47, Length ramp : 54.60, distance blocks Km : 6025.904, force blocks (MJ): 31359.114, Decrement - blocks : 1.01 %, Distance : 0.23 %, Force : 1.65 %
+  Row : 11, blocks : 29498, ramp inclination : 7.47, Length ramp : 60.06, distance blocks Km : 6042.337, force blocks (MJ): 31872.799, Decrement - blocks : 1.01 %, Distance : 0.27 %, Force : 1.64 %
+  Row : 12, blocks : 29197, ramp inclination : 7.47, Length ramp : 65.52, distance blocks Km : 6061.635, force blocks (MJ): 32391.564, Decrement - blocks : 1.02 %, Distance : 0.32 %, Force : 1.63 %
+  Row : 13, blocks : 28899, ramp inclination : 7.47, Length ramp : 70.98, distance blocks Km : 6083.787, force blocks (MJ): 32915.522, Decrement - blocks : 1.02 %, Distance : 0.37 %, Force : 1.62 %
+  Row : 14, blocks : 28602, ramp inclination : 7.47, Length ramp : 76.44, distance blocks Km : 6168.057, force blocks (MJ): 33444.724, Decrement - blocks : 1.03 %, Distance : 1.39 %, Force : 1.61 %
+  Row : 15, blocks : 28306, ramp inclination : 7.47, Length ramp : 81.90, distance blocks Km : 6197.367, force blocks (MJ): 33979.211, Decrement - blocks : 1.03 %, Distance : 0.48 %, Force : 1.60 %
+  Row : 16, blocks : 28012, ramp inclination : 7.47, Length ramp : 87.36, distance blocks Km : 6229.494, force blocks (MJ): 34518.974, Decrement - blocks : 1.04 %, Distance : 0.52 %, Force : 1.59 %
+  Row : 17, blocks : 27719, ramp inclination : 7.47, Length ramp : 92.82, distance blocks Km : 6264.399, force blocks (MJ): 35063.984, Decrement - blocks : 1.05 %, Distance : 0.56 %, Force : 1.58 %
+  Row : 18, blocks : 27428, ramp inclination : 7.47, Length ramp : 98.28, distance blocks Km : 6302.036, force blocks (MJ): 35614.164, Decrement - blocks : 1.05 %, Distance : 0.60 %, Force : 1.57 %
+  Row : 19, blocks : 27139, ramp inclination : 7.47, Length ramp : 103.74, distance blocks Km : 6342.352, force blocks (MJ): 36169.416, Decrement - blocks : 1.05 %, Distance : 0.64 %, Force : 1.56 %
+  Row : 20, blocks : 26851, ramp inclination : 7.47, Length ramp : 109.20, distance blocks Km : 6385.288, force blocks (MJ): 36729.610, Decrement - blocks : 1.06 %, Distance : 0.68 %, Force : 1.55 %
+  Row : 21, blocks : 26564, ramp inclination : 7.47, Length ramp : 114.66, distance blocks Km : 6430.779, force blocks (MJ): 37294.578, Decrement - blocks : 1.07 %, Distance : 0.71 %, Force : 1.54 %
+  Row : 22, blocks : 26280, ramp inclination : 7.47, Length ramp : 120.12, distance blocks Km : 6551.583, force blocks (MJ): 37864.130, Decrement - blocks : 1.07 %, Distance : 1.88 %, Force : 1.53 %
+  Row : 23, blocks : 25996, ramp inclination : 7.47, Length ramp : 125.58, distance blocks Km : 6603.745, force blocks (MJ): 38438.025, Decrement - blocks : 1.08 %, Distance : 0.80 %, Force : 1.52 %
+  Row : 24, blocks : 25714, ramp inclination : 7.47, Length ramp : 131.04, distance blocks Km : 6658.251, force blocks (MJ): 39016.016, Decrement - blocks : 1.08 %, Distance : 0.83 %, Force : 1.50 %
+  Row : 25, blocks : 25434, ramp inclination : 7.47, Length ramp : 136.50, distance blocks Km : 6715.009, force blocks (MJ): 39597.809, Decrement - blocks : 1.09 %, Distance : 0.85 %, Force : 1.49 %
+  Row : 26, blocks : 25155, ramp inclination : 7.47, Length ramp : 141.96, distance blocks Km : 6773.914, force blocks (MJ): 40183.060, Decrement - blocks : 1.10 %, Distance : 0.88 %, Force : 1.48 %
+  Row : 27, blocks : 24878, ramp inclination : 7.47, Length ramp : 147.42, distance blocks Km : 6834.858, force blocks (MJ): 40771.408, Decrement - blocks : 1.10 %, Distance : 0.90 %, Force : 1.46 %
+  Row : 28, blocks : 24603, ramp inclination : 7.47, Length ramp : 152.88, distance blocks Km : 6897.722, force blocks (MJ): 41362.448, Decrement - blocks : 1.11 %, Distance : 0.92 %, Force : 1.45 %
+  Row : 29, blocks : 24329, ramp inclination : 7.47, Length ramp : 158.33, distance blocks Km : 6962.377, force blocks (MJ): 41955.729, Decrement - blocks : 1.11 %, Distance : 0.94 %, Force : 1.43 %
+  Row : 30, blocks : 24056, ramp inclination : 7.47, Length ramp : 163.79, distance blocks Km : 7117.277, force blocks (MJ): 42550.743, Decrement - blocks : 1.12 %, Distance : 2.22 %, Force : 1.42 %
+  Row : 31, blocks : 23785, ramp inclination : 7.47, Length ramp : 169.25, distance blocks Km : 7187.103, force blocks (MJ): 43146.947, Decrement - blocks : 1.13 %, Distance : 0.98 %, Force : 1.40 %
+  Row : 32, blocks : 23515, ramp inclination : 7.47, Length ramp : 174.71, distance blocks Km : 7258.295, force blocks (MJ): 43743.735, Decrement - blocks : 1.14 %, Distance : 0.99 %, Force : 1.38 %
+  Row : 33, blocks : 23247, ramp inclination : 7.47, Length ramp : 180.17, distance blocks Km : 7330.675, force blocks (MJ): 44340.441, Decrement - blocks : 1.14 %, Distance : 1.00 %, Force : 1.36 %
+  Row : 34, blocks : 22981, ramp inclination : 7.47, Length ramp : 185.63, distance blocks Km : 7404.052, force blocks (MJ): 44936.318, Decrement - blocks : 1.14 %, Distance : 1.00 %, Force : 1.34 %
+  Row : 35, blocks : 22716, ramp inclination : 7.47, Length ramp : 191.09, distance blocks Km : 7478.213, force blocks (MJ): 45530.536, Decrement - blocks : 1.15 %, Distance : 1.00 %, Force : 1.32 %
+  Row : 36, blocks : 22453, ramp inclination : 7.47, Length ramp : 196.55, distance blocks Km : 7552.925, force blocks (MJ): 46122.165, Decrement - blocks : 1.16 %, Distance : 1.00 %, Force : 1.30 %
+  Row : 37, blocks : 22191, ramp inclination : 7.47, Length ramp : 202.01, distance blocks Km : 7627.923, force blocks (MJ): 46710.141, Decrement - blocks : 1.17 %, Distance : 0.99 %, Force : 1.27 %
+Blocks per level : 1040275, distance blocks per level : 247237636.936698, force blocks per level : 1373911648191.68, force blocks ramp per level : 714575353822.016, % force ramp per level : 52.0102842684627, Total height : 26.98, rows : 38
+Level : 1 : Height : 20.59 : Block rows : 29, Separation : 16.13633, New base size : 155.799, Length : 158.5076, Ramp inclination : 7.463762, Start height : 26.98, % total height : 18.35749, Ramp length : 207.4732
+  Row : 38, blocks : 21931, ramp inclination : 7.46, Length ramp : 0.00, distance blocks Km : 7954.026, force blocks (MJ): 47928.196, Decrement - blocks : 1.17 %, Distance : 4.28 %, Force : 2.61 %
+  Row : 39, blocks : 21672, ramp inclination : 7.46, Length ramp : 5.47, distance blocks Km : 7888.073, force blocks (MJ): 47881.219, Decrement - blocks : 1.18 %, Distance : -0.83 %, Force : -0.10 %
+  Row : 40, blocks : 21415, ramp inclination : 7.46, Length ramp : 10.93, distance blocks Km : 7824.947, force blocks (MJ): 47838.926, Decrement - blocks : 1.19 %, Distance : -0.80 %, Force : -0.09 %
+  Row : 41, blocks : 21159, ramp inclination : 7.46, Length ramp : 16.40, distance blocks Km : 7764.727, force blocks (MJ): 47801.806, Decrement - blocks : 1.20 %, Distance : -0.77 %, Force : -0.08 %
+  Row : 42, blocks : 20905, ramp inclination : 7.46, Length ramp : 21.86, distance blocks Km : 7707.471, force blocks (MJ): 47770.260, Decrement - blocks : 1.20 %, Distance : -0.74 %, Force : -0.07 %
+  Row : 43, blocks : 20652, ramp inclination : 7.46, Length ramp : 27.33, distance blocks Km : 7653.218, force blocks (MJ): 47744.602, Decrement - blocks : 1.21 %, Distance : -0.70 %, Force : -0.05 %
+  Row : 44, blocks : 20401, ramp inclination : 7.46, Length ramp : 32.79, distance blocks Km : 7601.993, force blocks (MJ): 47725.089, Decrement - blocks : 1.22 %, Distance : -0.67 %, Force : -0.04 %
+  Row : 45, blocks : 20151, ramp inclination : 7.46, Length ramp : 38.26, distance blocks Km : 7553.805, force blocks (MJ): 47711.901, Decrement - blocks : 1.23 %, Distance : -0.63 %, Force : -0.03 %
+  Row : 46, blocks : 19903, ramp inclination : 7.46, Length ramp : 43.73, distance blocks Km : 7614.076, force blocks (MJ): 47705.172, Decrement - blocks : 1.23 %, Distance : 0.80 %, Force : -0.01 %
+  Row : 47, blocks : 19657, ramp inclination : 7.46, Length ramp : 49.19, distance blocks Km : 7571.634, force blocks (MJ): 47705.004, Decrement - blocks : 1.24 %, Distance : -0.56 %, Force : 0.00 %
+  Row : 48, blocks : 19412, ramp inclination : 7.46, Length ramp : 54.66, distance blocks Km : 7532.239, force blocks (MJ): 47711.432, Decrement - blocks : 1.25 %, Distance : -0.52 %, Force : 0.01 %
+  Row : 49, blocks : 19169, ramp inclination : 7.46, Length ramp : 60.12, distance blocks Km : 7495.859, force blocks (MJ): 47724.456, Decrement - blocks : 1.25 %, Distance : -0.48 %, Force : 0.03 %
+  Row : 50, blocks : 18927, ramp inclination : 7.46, Length ramp : 65.59, distance blocks Km : 7462.451, force blocks (MJ): 47744.039, Decrement - blocks : 1.26 %, Distance : -0.45 %, Force : 0.04 %
+  Row : 51, blocks : 18686, ramp inclination : 7.46, Length ramp : 71.06, distance blocks Km : 7431.966, force blocks (MJ): 47770.103, Decrement - blocks : 1.27 %, Distance : -0.41 %, Force : 0.05 %
+  Row : 52, blocks : 18448, ramp inclination : 7.46, Length ramp : 76.52, distance blocks Km : 7404.343, force blocks (MJ): 47802.539, Decrement - blocks : 1.27 %, Distance : -0.37 %, Force : 0.07 %
+  Row : 53, blocks : 18210, ramp inclination : 7.46, Length ramp : 81.99, distance blocks Km : 7379.515, force blocks (MJ): 47841.169, Decrement - blocks : 1.29 %, Distance : -0.34 %, Force : 0.08 %
+  Row : 54, blocks : 17975, ramp inclination : 7.46, Length ramp : 87.45, distance blocks Km : 7462.459, force blocks (MJ): 47885.824, Decrement - blocks : 1.29 %, Distance : 1.12 %, Force : 0.09 %
+  Row : 55, blocks : 17740, ramp inclination : 7.46, Length ramp : 92.92, distance blocks Km : 7443.036, force blocks (MJ): 47936.248, Decrement - blocks : 1.31 %, Distance : -0.26 %, Force : 0.11 %
+  Row : 56, blocks : 17508, ramp inclination : 7.46, Length ramp : 98.38, distance blocks Km : 7426.198, force blocks (MJ): 47992.182, Decrement - blocks : 1.31 %, Distance : -0.23 %, Force : 0.12 %
+  Row : 57, blocks : 17277, ramp inclination : 7.46, Length ramp : 103.85, distance blocks Km : 7411.839, force blocks (MJ): 48053.304, Decrement - blocks : 1.32 %, Distance : -0.19 %, Force : 0.13 %
+  Row : 58, blocks : 17047, ramp inclination : 7.46, Length ramp : 109.32, distance blocks Km : 7399.843, force blocks (MJ): 48119.254, Decrement - blocks : 1.33 %, Distance : -0.16 %, Force : 0.14 %
+  Row : 59, blocks : 16819, ramp inclination : 7.46, Length ramp : 114.78, distance blocks Km : 7390.082, force blocks (MJ): 48189.618, Decrement - blocks : 1.34 %, Distance : -0.13 %, Force : 0.15 %
+  Row : 60, blocks : 16593, ramp inclination : 7.46, Length ramp : 120.25, distance blocks Km : 7382.416, force blocks (MJ): 48263.951, Decrement - blocks : 1.34 %, Distance : -0.10 %, Force : 0.15 %
+  Row : 61, blocks : 16368, ramp inclination : 7.46, Length ramp : 125.71, distance blocks Km : 7376.693, force blocks (MJ): 48341.722, Decrement - blocks : 1.36 %, Distance : -0.08 %, Force : 0.16 %
+  Row : 62, blocks : 16144, ramp inclination : 7.46, Length ramp : 131.18, distance blocks Km : 7480.632, force blocks (MJ): 48422.349, Decrement - blocks : 1.37 %, Distance : 1.41 %, Force : 0.17 %
+  Row : 63, blocks : 15922, ramp inclination : 7.46, Length ramp : 136.64, distance blocks Km : 7478.786, force blocks (MJ): 48505.189, Decrement - blocks : 1.38 %, Distance : -0.02 %, Force : 0.17 %
+  Row : 64, blocks : 15702, ramp inclination : 7.46, Length ramp : 142.11, distance blocks Km : 7478.388, force blocks (MJ): 48589.487, Decrement - blocks : 1.38 %, Distance : -0.01 %, Force : 0.17 %
+  Row : 65, blocks : 15483, ramp inclination : 7.46, Length ramp : 147.58, distance blocks Km : 7479.209, force blocks (MJ): 48674.410, Decrement - blocks : 1.39 %, Distance : 0.01 %, Force : 0.17 %
+  Row : 66, blocks : 15266, ramp inclination : 7.46, Length ramp : 153.04, distance blocks Km : 7480.989, force blocks (MJ): 48758.980, Decrement - blocks : 1.40 %, Distance : 0.02 %, Force : 0.17 %
+Blocks per level : 536542, distance blocks per level : 218530913.241048, force blocks per level : 1392138432639.17, force blocks ramp per level : 1093310372632.65, % force ramp per level : 78.5346016602663, Total height : 47.57, rows : 67
+Decrement: Blocks per level : 48.42 %, distance blocks per level : 11.61 %, force blocks per level : -1.33 %
+Level : 2 : Height : 17.04 : Block rows : 24, Separation : 13.3542, New base size : 129.0906, Length : 128.6815, Ramp inclination : 7.609455, Start height : 47.57, % total height : 32.36715, Ramp length : 365.9809
+  Row : 67, blocks : 15050, ramp inclination : 7.61, Length ramp : 0.00, distance blocks Km : 7581.413, force blocks (MJ): 49275.463, Decrement - blocks : 1.41 %, Distance : 1.34 %, Force : 1.06 %
+  Row : 68, blocks : 14836, ramp inclination : 7.61, Length ramp : 5.36, distance blocks Km : 7488.446, force blocks (MJ): 48931.758, Decrement - blocks : 1.42 %, Distance : -1.23 %, Force : -0.70 %
+  Row : 69, blocks : 14623, ramp inclination : 7.61, Length ramp : 10.72, distance blocks Km : 7397.955, force blocks (MJ): 48593.951, Decrement - blocks : 1.44 %, Distance : -1.21 %, Force : -0.69 %
+  Row : 70, blocks : 14412, ramp inclination : 7.61, Length ramp : 16.09, distance blocks Km : 7423.665, force blocks (MJ): 48262.470, Decrement - blocks : 1.44 %, Distance : 0.35 %, Force : -0.68 %
+  Row : 71, blocks : 14202, ramp inclination : 7.61, Length ramp : 21.45, distance blocks Km : 7338.337, force blocks (MJ): 47937.602, Decrement - blocks : 1.46 %, Distance : -1.15 %, Force : -0.67 %
+  Row : 72, blocks : 13994, ramp inclination : 7.61, Length ramp : 26.81, distance blocks Km : 7255.631, force blocks (MJ): 47619.591, Decrement - blocks : 1.46 %, Distance : -1.13 %, Force : -0.66 %
+  Row : 73, blocks : 13788, ramp inclination : 7.61, Length ramp : 32.17, distance blocks Km : 7175.549, force blocks (MJ): 47308.589, Decrement - blocks : 1.47 %, Distance : -1.10 %, Force : -0.65 %
+  Row : 74, blocks : 13583, ramp inclination : 7.61, Length ramp : 37.53, distance blocks Km : 7098.080, force blocks (MJ): 47004.709, Decrement - blocks : 1.49 %, Distance : -1.08 %, Force : -0.64 %
+  Row : 75, blocks : 13379, ramp inclination : 7.61, Length ramp : 42.89, distance blocks Km : 7023.205, force blocks (MJ): 46708.005, Decrement - blocks : 1.50 %, Distance : -1.05 %, Force : -0.63 %
+  Row : 76, blocks : 13177, ramp inclination : 7.61, Length ramp : 48.26, distance blocks Km : 6950.893, force blocks (MJ): 46418.489, Decrement - blocks : 1.51 %, Distance : -1.03 %, Force : -0.62 %
+  Row : 77, blocks : 12977, ramp inclination : 7.61, Length ramp : 53.62, distance blocks Km : 6881.106, force blocks (MJ): 46136.116, Decrement - blocks : 1.52 %, Distance : -1.00 %, Force : -0.61 %
+  Row : 78, blocks : 12778, ramp inclination : 7.61, Length ramp : 58.98, distance blocks Km : 6930.241, force blocks (MJ): 45860.800, Decrement - blocks : 1.53 %, Distance : 0.71 %, Force : -0.60 %
+  Row : 79, blocks : 12581, ramp inclination : 7.61, Length ramp : 64.34, distance blocks Km : 6865.740, force blocks (MJ): 45592.423, Decrement - blocks : 1.54 %, Distance : -0.93 %, Force : -0.59 %
+  Row : 80, blocks : 12385, ramp inclination : 7.61, Length ramp : 69.70, distance blocks Km : 6803.620, force blocks (MJ): 45330.806, Decrement - blocks : 1.56 %, Distance : -0.90 %, Force : -0.57 %
+  Row : 81, blocks : 12191, ramp inclination : 7.61, Length ramp : 75.06, distance blocks Km : 6743.806, force blocks (MJ): 45075.740, Decrement - blocks : 1.57 %, Distance : -0.88 %, Force : -0.56 %
+  Row : 82, blocks : 11998, ramp inclination : 7.61, Length ramp : 80.43, distance blocks Km : 6686.213, force blocks (MJ): 44826.969, Decrement - blocks : 1.58 %, Distance : -0.85 %, Force : -0.55 %
+  Row : 83, blocks : 11807, ramp inclination : 7.61, Length ramp : 85.79, distance blocks Km : 6630.744, force blocks (MJ): 44584.186, Decrement - blocks : 1.59 %, Distance : -0.83 %, Force : -0.54 %
+  Row : 84, blocks : 11617, ramp inclination : 7.61, Length ramp : 91.15, distance blocks Km : 6577.292, force blocks (MJ): 44347.043, Decrement - blocks : 1.61 %, Distance : -0.81 %, Force : -0.53 %
+  Row : 85, blocks : 11429, ramp inclination : 7.61, Length ramp : 96.51, distance blocks Km : 6525.740, force blocks (MJ): 44115.119, Decrement - blocks : 1.62 %, Distance : -0.78 %, Force : -0.52 %
+  Row : 86, blocks : 11242, ramp inclination : 7.61, Length ramp : 101.87, distance blocks Km : 6597.489, force blocks (MJ): 43887.959, Decrement - blocks : 1.64 %, Distance : 1.10 %, Force : -0.51 %
+  Row : 87, blocks : 11057, ramp inclination : 7.61, Length ramp : 107.23, distance blocks Km : 6549.935, force blocks (MJ): 43664.998, Decrement - blocks : 1.65 %, Distance : -0.72 %, Force : -0.51 %
+  Row : 88, blocks : 10874, ramp inclination : 7.61, Length ramp : 112.60, distance blocks Km : 6503.858, force blocks (MJ): 43445.641, Decrement - blocks : 1.66 %, Distance : -0.70 %, Force : -0.50 %
+  Row : 89, blocks : 10692, ramp inclination : 7.61, Length ramp : 117.96, distance blocks Km : 6459.073, force blocks (MJ): 43229.158, Decrement - blocks : 1.67 %, Distance : -0.69 %, Force : -0.50 %
+  Row : 90, blocks : 10511, ramp inclination : 7.61, Length ramp : 123.32, distance blocks Km : 6415.367, force blocks (MJ): 43014.720, Decrement - blocks : 1.69 %, Distance : -0.68 %, Force : -0.50 %
+Blocks per level : 305183, distance blocks per level : 165903397.475576, force blocks per level : 1101172306439.43, force blocks ramp per level : 944897485060.229, % force ramp per level : 85.8083225971688, Total height : 64.61, rows : 91
+Decrement: Blocks per level : 43.12 %, distance blocks per level : 24.08 %, force blocks per level : 20.90 %
+Level : 3 : Height : 13.49 : Block rows : 19, Separation : 10.57208, New base size : 107.9465, Length : 104.363, Ramp inclination : 7.426856, Start height : 64.61, % total height : 43.96135, Ramp length : 494.6624
+  Row : 91, blocks : 10332, ramp inclination : 7.43, Length ramp : 0.00, distance blocks Km : 6439.528, force blocks (MJ): 43096.990, Decrement - blocks : 1.70 %, Distance : 0.38 %, Force : 0.19 %
+  Row : 92, blocks : 10155, ramp inclination : 7.43, Length ramp : 5.49, distance blocks Km : 6335.044, force blocks (MJ): 42609.858, Decrement - blocks : 1.71 %, Distance : -1.62 %, Force : -1.13 %
+  Row : 93, blocks : 9979, ramp inclination : 7.43, Length ramp : 10.99, distance blocks Km : 6233.313, force blocks (MJ): 42130.474, Decrement - blocks : 1.73 %, Distance : -1.61 %, Force : -1.13 %
+  Row : 94, blocks : 9805, ramp inclination : 7.43, Length ramp : 16.48, distance blocks Km : 6258.781, force blocks (MJ): 41659.179, Decrement - blocks : 1.74 %, Distance : 0.41 %, Force : -1.12 %
+  Row : 95, blocks : 9632, ramp inclination : 7.43, Length ramp : 21.97, distance blocks Km : 6161.644, force blocks (MJ): 41196.227, Decrement - blocks : 1.76 %, Distance : -1.55 %, Force : -1.11 %
+  Row : 96, blocks : 9461, ramp inclination : 7.43, Length ramp : 27.46, distance blocks Km : 6067.378, force blocks (MJ): 40741.771, Decrement - blocks : 1.78 %, Distance : -1.53 %, Force : -1.10 %
+  Row : 97, blocks : 9291, ramp inclination : 7.43, Length ramp : 32.96, distance blocks Km : 5975.970, force blocks (MJ): 40295.899, Decrement - blocks : 1.80 %, Distance : -1.51 %, Force : -1.09 %
+  Row : 98, blocks : 9123, ramp inclination : 7.43, Length ramp : 38.45, distance blocks Km : 5887.392, force blocks (MJ): 39858.624, Decrement - blocks : 1.81 %, Distance : -1.48 %, Force : -1.09 %
+  Row : 99, blocks : 8956, ramp inclination : 7.43, Length ramp : 43.94, distance blocks Km : 5801.599, force blocks (MJ): 39429.901, Decrement - blocks : 1.83 %, Distance : -1.46 %, Force : -1.08 %
+  Row : 100, blocks : 8791, ramp inclination : 7.43, Length ramp : 49.44, distance blocks Km : 5718.536, force blocks (MJ): 39009.622, Decrement - blocks : 1.84 %, Distance : -1.43 %, Force : -1.07 %
+  Row : 101, blocks : 8628, ramp inclination : 7.43, Length ramp : 54.93, distance blocks Km : 5638.131, force blocks (MJ): 38597.633, Decrement - blocks : 1.85 %, Distance : -1.41 %, Force : -1.06 %
+  Row : 102, blocks : 8466, ramp inclination : 7.43, Length ramp : 60.42, distance blocks Km : 5679.088, force blocks (MJ): 38193.702, Decrement - blocks : 1.88 %, Distance : 0.73 %, Force : -1.05 %
+  Row : 103, blocks : 8305, ramp inclination : 7.43, Length ramp : 65.91, distance blocks Km : 5603.087, force blocks (MJ): 37797.561, Decrement - blocks : 1.90 %, Distance : -1.34 %, Force : -1.04 %
+  Row : 104, blocks : 8146, ramp inclination : 7.43, Length ramp : 71.41, distance blocks Km : 5529.505, force blocks (MJ): 37408.860, Decrement - blocks : 1.91 %, Distance : -1.31 %, Force : -1.03 %
+  Row : 105, blocks : 7989, ramp inclination : 7.43, Length ramp : 76.90, distance blocks Km : 5458.215, force blocks (MJ): 37027.198, Decrement - blocks : 1.93 %, Distance : -1.29 %, Force : -1.02 %
+  Row : 106, blocks : 7833, ramp inclination : 7.43, Length ramp : 82.39, distance blocks Km : 5389.073, force blocks (MJ): 36652.077, Decrement - blocks : 1.95 %, Distance : -1.27 %, Force : -1.01 %
+  Row : 107, blocks : 7679, ramp inclination : 7.43, Length ramp : 87.88, distance blocks Km : 5321.913, force blocks (MJ): 36282.940, Decrement - blocks : 1.97 %, Distance : -1.25 %, Force : -1.01 %
+  Row : 108, blocks : 7526, ramp inclination : 7.43, Length ramp : 93.38, distance blocks Km : 5256.544, force blocks (MJ): 35919.101, Decrement - blocks : 1.99 %, Distance : -1.23 %, Force : -1.00 %
+  Row : 109, blocks : 7375, ramp inclination : 7.43, Length ramp : 98.87, distance blocks Km : 5192.747, force blocks (MJ): 35559.758, Decrement - blocks : 2.01 %, Distance : -1.21 %, Force : -1.00 %
+Blocks per level : 167472, distance blocks per level : 109947488.199495, force blocks per level : 743467374116.731, force blocks ramp per level : 662541281276.168, % force ramp per level : 89.1150444985287, Total height : 78.1, rows : 110
+Decrement: Blocks per level : 45.12 %, distance blocks per level : 33.73 %, force blocks per level : 32.48 %
+Level : 4 : Height : 11.36 : Block rows : 16, Separation : 8.902802, New base size : 90.14087, Length : 84.71211, Ramp inclination : 7.706652, Start height : 78.1, % total height : 53.14009, Ramp length : 599.0253
+  Row : 110, blocks : 7225, ramp inclination : 7.71, Length ramp : 0.00, distance blocks Km : 5176.409, force blocks (MJ): 35409.217, Decrement - blocks : 2.03 %, Distance : -0.31 %, Force : -0.42 %
+  Row : 111, blocks : 7077, ramp inclination : 7.71, Length ramp : 5.29, distance blocks Km : 5187.847, force blocks (MJ): 34859.942, Decrement - blocks : 2.05 %, Distance : 0.22 %, Force : -1.55 %
+  Row : 112, blocks : 6930, ramp inclination : 7.71, Length ramp : 10.59, distance blocks Km : 5084.017, force blocks (MJ): 34318.874, Decrement - blocks : 2.08 %, Distance : -2.00 %, Force : -1.55 %
+  Row : 113, blocks : 6785, ramp inclination : 7.71, Length ramp : 15.88, distance blocks Km : 4982.690, force blocks (MJ): 33786.258, Decrement - blocks : 2.09 %, Distance : -1.99 %, Force : -1.55 %
+  Row : 114, blocks : 6641, ramp inclination : 7.71, Length ramp : 21.18, distance blocks Km : 4883.866, force blocks (MJ): 33262.257, Decrement - blocks : 2.12 %, Distance : -1.98 %, Force : -1.55 %
+  Row : 115, blocks : 6499, ramp inclination : 7.71, Length ramp : 26.47, distance blocks Km : 4787.528, force blocks (MJ): 32746.933, Decrement - blocks : 2.14 %, Distance : -1.97 %, Force : -1.55 %
+  Row : 116, blocks : 6359, ramp inclination : 7.71, Length ramp : 31.77, distance blocks Km : 4693.645, force blocks (MJ): 32240.300, Decrement - blocks : 2.15 %, Distance : -1.96 %, Force : -1.55 %
+  Row : 117, blocks : 6220, ramp inclination : 7.71, Length ramp : 37.06, distance blocks Km : 4602.174, force blocks (MJ): 31742.296, Decrement - blocks : 2.19 %, Distance : -1.95 %, Force : -1.54 %
+  Row : 118, blocks : 6082, ramp inclination : 7.71, Length ramp : 42.36, distance blocks Km : 4513.060, force blocks (MJ): 31252.807, Decrement - blocks : 2.22 %, Distance : -1.94 %, Force : -1.54 %
+  Row : 119, blocks : 5947, ramp inclination : 7.71, Length ramp : 47.65, distance blocks Km : 4540.140, force blocks (MJ): 30771.651, Decrement - blocks : 2.22 %, Distance : 0.60 %, Force : -1.54 %
+  Row : 120, blocks : 5812, ramp inclination : 7.71, Length ramp : 52.95, distance blocks Km : 4455.109, force blocks (MJ): 30298.597, Decrement - blocks : 2.27 %, Distance : -1.87 %, Force : -1.54 %
+  Row : 121, blocks : 5679, ramp inclination : 7.71, Length ramp : 58.24, distance blocks Km : 4372.218, force blocks (MJ): 29833.339, Decrement - blocks : 2.29 %, Distance : -1.86 %, Force : -1.54 %
+  Row : 122, blocks : 5548, ramp inclination : 7.71, Length ramp : 63.53, distance blocks Km : 4291.355, force blocks (MJ): 29375.507, Decrement - blocks : 2.31 %, Distance : -1.85 %, Force : -1.53 %
+  Row : 123, blocks : 5418, ramp inclination : 7.71, Length ramp : 68.83, distance blocks Km : 4212.395, force blocks (MJ): 28924.651, Decrement - blocks : 2.34 %, Distance : -1.84 %, Force : -1.53 %
+  Row : 124, blocks : 5290, ramp inclination : 7.71, Length ramp : 74.12, distance blocks Km : 4135.191, force blocks (MJ): 28480.233, Decrement - blocks : 2.36 %, Distance : -1.83 %, Force : -1.54 %
+  Row : 125, blocks : 5163, ramp inclination : 7.71, Length ramp : 79.42, distance blocks Km : 4059.570, force blocks (MJ): 28041.596, Decrement - blocks : 2.40 %, Distance : -1.83 %, Force : -1.54 %
+Blocks per level : 98675, distance blocks per level : 73977213.881918, force blocks per level : 505344457587.414, force blocks ramp per level : 459189380958.856, % force ramp per level : 90.8666106977983, Total height : 89.46, rows : 126
+Decrement: Blocks per level : 41.08 %, distance blocks per level : 32.72 %, force blocks per level : 32.03 %
+Level : 5 : Height : 9.23 : Block rows : 13, Separation : 7.233526, New base size : 75.67381, Length : 68.37045, Ramp inclination : 7.758611, Start height : 89.46, % total height : 60.86956, Ramp length : 683.7374
+  Row : 126, blocks : 5038, ramp inclination : 7.76, Length ramp : 0.00, distance blocks Km : 4017.266, force blocks (MJ): 27749.899, Decrement - blocks : 2.42 %, Distance : -1.04 %, Force : -1.04 %
+  Row : 127, blocks : 4915, ramp inclination : 7.76, Length ramp : 5.26, distance blocks Km : 4028.694, force blocks (MJ): 27194.977, Decrement - blocks : 2.44 %, Distance : 0.28 %, Force : -2.00 %
+  Row : 128, blocks : 4793, ramp inclination : 7.76, Length ramp : 10.52, distance blocks Km : 3928.494, force blocks (MJ): 26649.082, Decrement - blocks : 2.48 %, Distance : -2.49 %, Force : -2.01 %
+  Row : 129, blocks : 4672, ramp inclination : 7.76, Length ramp : 15.78, distance blocks Km : 3830.887, force blocks (MJ): 26112.387, Decrement - blocks : 2.52 %, Distance : -2.48 %, Force : -2.01 %
+  Row : 130, blocks : 4553, ramp inclination : 7.76, Length ramp : 21.04, distance blocks Km : 3735.861, force blocks (MJ): 25584.969, Decrement - blocks : 2.55 %, Distance : -2.48 %, Force : -2.02 %
+  Row : 131, blocks : 4435, ramp inclination : 7.76, Length ramp : 26.30, distance blocks Km : 3643.382, force blocks (MJ): 25066.819, Decrement - blocks : 2.59 %, Distance : -2.48 %, Force : -2.03 %
+  Row : 132, blocks : 4320, ramp inclination : 7.76, Length ramp : 31.56, distance blocks Km : 3553.401, force blocks (MJ): 24557.857, Decrement - blocks : 2.59 %, Distance : -2.47 %, Force : -2.03 %
+  Row : 133, blocks : 4205, ramp inclination : 7.76, Length ramp : 36.81, distance blocks Km : 3465.852, force blocks (MJ): 24057.935, Decrement - blocks : 2.66 %, Distance : -2.46 %, Force : -2.04 %
+  Row : 134, blocks : 4092, ramp inclination : 7.76, Length ramp : 42.07, distance blocks Km : 3380.653, force blocks (MJ): 23566.836, Decrement - blocks : 2.69 %, Distance : -2.46 %, Force : -2.04 %
+  Row : 135, blocks : 3981, ramp inclination : 7.76, Length ramp : 47.33, distance blocks Km : 3401.506, force blocks (MJ): 23084.263, Decrement - blocks : 2.71 %, Distance : 0.62 %, Force : -2.05 %
+  Row : 136, blocks : 3871, ramp inclination : 7.76, Length ramp : 52.59, distance blocks Km : 3319.582, force blocks (MJ): 22609.848, Decrement - blocks : 2.76 %, Distance : -2.41 %, Force : -2.06 %
+  Row : 137, blocks : 3763, ramp inclination : 7.76, Length ramp : 57.85, distance blocks Km : 3239.706, force blocks (MJ): 22143.126, Decrement - blocks : 2.79 %, Distance : -2.41 %, Force : -2.06 %
+  Row : 138, blocks : 3656, ramp inclination : 7.76, Length ramp : 63.11, distance blocks Km : 3161.714, force blocks (MJ): 21683.526, Decrement - blocks : 2.84 %, Distance : -2.41 %, Force : -2.08 %
+Blocks per level : 56294, distance blocks per level : 46706996.9203873, force blocks per level : 320061522969.756, force blocks ramp per level : 294060406053.553, % force ramp per level : 91.8762128371614, Total height : 98.69, rows : 139
+Decrement: Blocks per level : 42.95 %, distance blocks per level : 36.86 %, force blocks per level : 36.66 %
+Level : 6 : Height : 7.1 : Block rows : 10, Separation : 5.564251, New base size : 64.54531, Length : 55.34912, Ramp inclination : 7.370017, Start height : 98.69, % total height : 67.14976, Ramp length : 752.1078
+  Row : 139, blocks : 3551, ramp inclination : 7.37, Length ramp : 0.00, distance blocks Km : 3108.026, force blocks (MJ): 21329.449, Decrement - blocks : 2.87 %, Distance : -1.70 %, Force : -1.63 %
+  Row : 140, blocks : 3447, ramp inclination : 7.37, Length ramp : 5.53, distance blocks Km : 3014.740, force blocks (MJ): 20800.685, Decrement - blocks : 2.93 %, Distance : -3.00 %, Force : -2.48 %
+  Row : 141, blocks : 3345, ramp inclination : 7.37, Length ramp : 11.07, distance blocks Km : 2924.019, force blocks (MJ): 20282.244, Decrement - blocks : 2.96 %, Distance : -3.01 %, Force : -2.49 %
+  Row : 142, blocks : 3245, ramp inclination : 7.37, Length ramp : 16.60, distance blocks Km : 2835.850, force blocks (MJ): 19774.227, Decrement - blocks : 2.99 %, Distance : -3.02 %, Force : -2.50 %
+  Row : 143, blocks : 3146, ramp inclination : 7.37, Length ramp : 22.14, distance blocks Km : 2847.952, force blocks (MJ): 19276.612, Decrement - blocks : 3.05 %, Distance : 0.43 %, Force : -2.52 %
+  Row : 144, blocks : 3048, ramp inclination : 7.37, Length ramp : 27.67, distance blocks Km : 2763.748, force blocks (MJ): 18789.274, Decrement - blocks : 3.12 %, Distance : -2.96 %, Force : -2.53 %
+  Row : 145, blocks : 2952, ramp inclination : 7.37, Length ramp : 33.21, distance blocks Km : 2681.948, force blocks (MJ): 18311.975, Decrement - blocks : 3.15 %, Distance : -2.96 %, Force : -2.54 %
+  Row : 146, blocks : 2858, ramp inclination : 7.37, Length ramp : 38.74, distance blocks Km : 2602.447, force blocks (MJ): 17844.377, Decrement - blocks : 3.18 %, Distance : -2.96 %, Force : -2.55 %
+  Row : 147, blocks : 2765, ramp inclination : 7.37, Length ramp : 44.28, distance blocks Km : 2525.114, force blocks (MJ): 17386.028, Decrement - blocks : 3.25 %, Distance : -2.97 %, Force : -2.57 %
+  Row : 148, blocks : 2673, ramp inclination : 7.37, Length ramp : 49.81, distance blocks Km : 2449.791, force blocks (MJ): 16936.348, Decrement - blocks : 3.33 %, Distance : -2.98 %, Force : -2.59 %
+Blocks per level : 31030, distance blocks per level : 27753635.724093, force blocks per level : 190731218075.598, force blocks ramp per level : 176282412978.941, % force ramp per level : 92.4245200956403, Total height : 105.79, rows : 149
+Decrement: Blocks per level : 44.88 %, distance blocks per level : 40.58 %, force blocks per level : 40.41 %
+Level : 7 : Height : 5.68 : Block rows : 8, Separation : 4.451401, New base size : 55.64251, Length : 45.21437, Ramp inclination : 7.216779, Start height : 105.79, % total height : 71.98067, Ramp length : 807.457
+  Row : 149, blocks : 2583, ramp inclination : 7.22, Length ramp : 0.00, distance blocks Km : 2392.474, force blocks (MJ): 16566.003, Decrement - blocks : 3.37 %, Distance : -2.34 %, Force : -2.19 %
+  Row : 150, blocks : 2495, ramp inclination : 7.22, Length ramp : 5.65, distance blocks Km : 2306.900, force blocks (MJ): 16071.158, Decrement - blocks : 3.41 %, Distance : -3.58 %, Force : -2.99 %
+  Row : 151, blocks : 2408, ramp inclination : 7.22, Length ramp : 11.30, distance blocks Km : 2315.372, force blocks (MJ): 15587.330, Decrement - blocks : 3.49 %, Distance : 0.37 %, Force : -3.01 %
+  Row : 152, blocks : 2323, ramp inclination : 7.22, Length ramp : 16.96, distance blocks Km : 2233.491, force blocks (MJ): 15114.522, Decrement - blocks : 3.53 %, Distance : -3.54 %, Force : -3.03 %
+  Row : 153, blocks : 2239, ramp inclination : 7.22, Length ramp : 22.61, distance blocks Km : 2154.242, force blocks (MJ): 14652.602, Decrement - blocks : 3.62 %, Distance : -3.55 %, Force : -3.06 %
+  Row : 154, blocks : 2157, ramp inclination : 7.22, Length ramp : 28.26, distance blocks Km : 2077.532, force blocks (MJ): 14201.301, Decrement - blocks : 3.66 %, Distance : -3.56 %, Force : -3.08 %
+  Row : 155, blocks : 2077, ramp inclination : 7.22, Length ramp : 33.91, distance blocks Km : 2003.233, force blocks (MJ): 13760.215, Decrement - blocks : 3.71 %, Distance : -3.58 %, Force : -3.11 %
+  Row : 156, blocks : 1998, ramp inclination : 7.22, Length ramp : 39.56, distance blocks Km : 1931.187, force blocks (MJ): 13328.794, Decrement - blocks : 3.80 %, Distance : -3.60 %, Force : -3.14 %
+Blocks per level : 18280, distance blocks per level : 17414430.1758595, force blocks per level : 119281925913.319, force blocks ramp per level : 110549202510.548, % force ramp per level : 92.6789215248614, Total height : 111.47, rows : 157
+Decrement: Blocks per level : 41.09 %, distance blocks per level : 37.25 %, force blocks per level : 37.46 %
+Level : 8 : Height : 4.97 : Block rows : 7, Separation : 3.894976, New base size : 47.85256, Length : 36.84443, Ramp inclination : 7.752345, Start height : 111.47, % total height : 75.84541, Ramp length : 852.6713
+  Row : 157, blocks : 1920, ramp inclination : 7.75, Length ramp : 0.00, distance blocks Km : 1873.113, force blocks (MJ): 12958.861, Decrement - blocks : 3.90 %, Distance : -3.01 %, Force : -2.78 %
+  Row : 158, blocks : 1844, ramp inclination : 7.75, Length ramp : 5.26, distance blocks Km : 1794.510, force blocks (MJ): 12498.462, Decrement - blocks : 3.96 %, Distance : -4.20 %, Force : -3.55 %
+  Row : 159, blocks : 1770, ramp inclination : 7.75, Length ramp : 10.53, distance blocks Km : 1800.261, force blocks (MJ): 12048.799, Decrement - blocks : 4.01 %, Distance : 0.32 %, Force : -3.60 %
+  Row : 160, blocks : 1697, ramp inclination : 7.75, Length ramp : 15.79, distance blocks Km : 1725.049, force blocks (MJ): 11609.815, Decrement - blocks : 4.12 %, Distance : -4.18 %, Force : -3.64 %
+  Row : 161, blocks : 1625, ramp inclination : 7.75, Length ramp : 21.05, distance blocks Km : 1652.188, force blocks (MJ): 11181.327, Decrement - blocks : 4.24 %, Distance : -4.22 %, Force : -3.69 %
+  Row : 162, blocks : 1555, ramp inclination : 7.75, Length ramp : 26.32, distance blocks Km : 1581.582, force blocks (MJ): 10763.043, Decrement - blocks : 4.31 %, Distance : -4.27 %, Force : -3.74 %
+  Row : 163, blocks : 1487, ramp inclination : 7.75, Length ramp : 31.58, distance blocks Km : 1513.111, force blocks (MJ): 10354.548, Decrement - blocks : 4.37 %, Distance : -4.33 %, Force : -3.80 %
+Blocks per level : 11898, distance blocks per level : 11939813.4810419, force blocks per level : 81414856383.0219, force blocks ramp per level : 75528334182.5673, % force ramp per level : 92.7697198497029, Total height : 116.44, rows : 164
+Decrement: Blocks per level : 34.91 %, distance blocks per level : 31.44 %, force blocks per level : 31.75 %
+Level : 9 : Height : 3.55 : Block rows : 5, Separation : 2.782126, New base size : 42.28831, Length : 30.0656, Ramp inclination : 6.781026, Start height : 116.44, % total height : 79.22705, Ramp length : 889.5157
+  Row : 164, blocks : 1420, ramp inclination : 6.78, Length ramp : 0.00, distance blocks Km : 1455.442, force blocks (MJ): 9993.726, Decrement - blocks : 4.51 %, Distance : -3.81 %, Force : -3.48 %
+  Row : 165, blocks : 1355, ramp inclination : 6.78, Length ramp : 6.01, distance blocks Km : 1385.096, force blocks (MJ): 9578.636, Decrement - blocks : 4.58 %, Distance : -4.83 %, Force : -4.15 %
+  Row : 166, blocks : 1291, ramp inclination : 6.78, Length ramp : 12.03, distance blocks Km : 1317.470, force blocks (MJ): 9175.629, Decrement - blocks : 4.72 %, Distance : -4.88 %, Force : -4.21 %
+  Row : 167, blocks : 1229, ramp inclination : 6.78, Length ramp : 18.04, distance blocks Km : 1324.564, force blocks (MJ): 8784.431, Decrement - blocks : 4.80 %, Distance : 0.54 %, Force : -4.26 %
+  Row : 168, blocks : 1168, ramp inclination : 6.78, Length ramp : 24.05, distance blocks Km : 1260.332, force blocks (MJ): 8404.541, Decrement - blocks : 4.96 %, Distance : -4.85 %, Force : -4.32 %
+Blocks per level : 6463, distance blocks per level : 6742905.35227013, force blocks per level : 45936962571.6201, force blocks ramp per level : 42599546464.3162, % force ramp per level : 92.7347915045524, Total height : 119.99, rows : 169
+Decrement: Blocks per level : 45.68 %, distance blocks per level : 43.53 %, force blocks per level : 43.58 %
+Level : 10 : Height : 4.26 : Block rows : 6, Separation : 3.338551, New base size : 35.61121, Length : 35.14896, Ramp inclination : 6.961274, Start height : 119.99, % total height : 81.64252, Ramp length : 919.5814
+  Row : 169, blocks : 1109, ramp inclination : 6.96, Length ramp : 0.00, distance blocks Km : 1205.421, force blocks (MJ): 8064.947, Decrement - blocks : 5.05 %, Distance : -4.36 %, Force : -4.04 %
+  Row : 170, blocks : 1052, ramp inclination : 6.96, Length ramp : 5.86, distance blocks Km : 1139.299, force blocks (MJ): 7677.917, Decrement - blocks : 5.14 %, Distance : -5.49 %, Force : -4.80 %
+  Row : 171, blocks : 996, ramp inclination : 6.96, Length ramp : 11.72, distance blocks Km : 1075.803, force blocks (MJ): 7303.011, Decrement - blocks : 5.32 %, Distance : -5.57 %, Force : -4.88 %
+  Row : 172, blocks : 941, ramp inclination : 6.96, Length ramp : 17.57, distance blocks Km : 1014.878, force blocks (MJ): 6940.152, Decrement - blocks : 5.52 %, Distance : -5.66 %, Force : -4.97 %
+  Row : 173, blocks : 888, ramp inclination : 6.96, Length ramp : 23.43, distance blocks Km : 956.422, force blocks (MJ): 6589.027, Decrement - blocks : 5.63 %, Distance : -5.76 %, Force : -5.06 %
+  Row : 174, blocks : 837, ramp inclination : 6.96, Length ramp : 29.29, distance blocks Km : 900.270, force blocks (MJ): 6249.039, Decrement - blocks : 5.74 %, Distance : -5.87 %, Force : -5.16 %
+Blocks per level : 5823, distance blocks per level : 6292093.13217163, force blocks per level : 42824092068.9137, force blocks ramp per level : 39697149200.7264, % force ramp per level : 92.6981689111931, Total height : 124.25, rows : 175
+Decrement: Blocks per level : 9.90 %, distance blocks per level : 6.69 %, force blocks per level : 6.78 %
+Level : 11 : Height : 21.3 : Block rows : 30, Separation : 16.69275, New base size : 2.2257, Length : 0, Ramp inclination : 0, Start height : 124.25, % total height : 84.54107, Ramp length : 954.7303
+  Row : 175, blocks : 787, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 908.077, force blocks (MJ): 5920.280, Decrement - blocks : 5.97 %, Distance : 0.87 %, Force : -5.26 %
+  Row : 176, blocks : 738, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 846.464, force blocks (MJ): 5567.484, Decrement - blocks : 6.23 %, Distance : -6.78 %, Force : -5.96 %
+  Row : 177, blocks : 692, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 787.021, force blocks (MJ): 5224.798, Decrement - blocks : 6.23 %, Distance : -7.02 %, Force : -6.16 %
+  Row : 178, blocks : 646, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 729.746, force blocks (MJ): 4892.295, Decrement - blocks : 6.65 %, Distance : -7.28 %, Force : -6.36 %
+  Row : 179, blocks : 602, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 674.639, force blocks (MJ): 4570.045, Decrement - blocks : 6.81 %, Distance : -7.55 %, Force : -6.59 %
+  Row : 180, blocks : 560, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 621.699, force blocks (MJ): 4258.120, Decrement - blocks : 6.98 %, Distance : -7.85 %, Force : -6.83 %
+  Row : 181, blocks : 520, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 570.927, force blocks (MJ): 3956.592, Decrement - blocks : 7.14 %, Distance : -8.17 %, Force : -7.08 %
+  Row : 182, blocks : 480, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 522.321, force blocks (MJ): 3665.531, Decrement - blocks : 7.69 %, Distance : -8.51 %, Force : -7.36 %
+  Row : 183, blocks : 443, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 522.353, force blocks (MJ): 3385.010, Decrement - blocks : 7.71 %, Distance : 0.01 %, Force : -7.65 %
+  Row : 184, blocks : 407, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 475.908, force blocks (MJ): 3115.100, Decrement - blocks : 8.13 %, Distance : -8.89 %, Force : -7.97 %
+  Row : 185, blocks : 372, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 431.629, force blocks (MJ): 2855.872, Decrement - blocks : 8.60 %, Distance : -9.30 %, Force : -8.32 %
+  Row : 186, blocks : 339, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 389.514, force blocks (MJ): 2607.397, Decrement - blocks : 8.87 %, Distance : -9.76 %, Force : -8.70 %
+  Row : 187, blocks : 308, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 349.565, force blocks (MJ): 2369.748, Decrement - blocks : 9.14 %, Distance : -10.26 %, Force : -9.11 %
+  Row : 188, blocks : 278, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 311.779, force blocks (MJ): 2142.994, Decrement - blocks : 9.74 %, Distance : -10.81 %, Force : -9.57 %
+  Row : 189, blocks : 249, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 276.157, force blocks (MJ): 1927.209, Decrement - blocks : 10.43 %, Distance : -11.43 %, Force : -10.07 %
+  Row : 190, blocks : 222, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 242.698, force blocks (MJ): 1722.463, Decrement - blocks : 10.84 %, Distance : -12.12 %, Force : -10.62 %
+  Row : 191, blocks : 197, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 242.713, force blocks (MJ): 1528.827, Decrement - blocks : 11.26 %, Distance : 0.01 %, Force : -11.24 %
+  Row : 192, blocks : 173, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 211.413, force blocks (MJ): 1346.374, Decrement - blocks : 12.18 %, Distance : -12.90 %, Force : -11.93 %
+  Row : 193, blocks : 151, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 182.275, force blocks (MJ): 1175.174, Decrement - blocks : 12.72 %, Distance : -13.78 %, Force : -12.72 %
+  Row : 194, blocks : 130, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 155.299, force blocks (MJ): 1015.300, Decrement - blocks : 13.91 %, Distance : -14.80 %, Force : -13.60 %
+  Row : 195, blocks : 111, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 130.484, force blocks (MJ): 866.821, Decrement - blocks : 14.62 %, Distance : -15.98 %, Force : -14.62 %
+  Row : 196, blocks : 93, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 107.830, force blocks (MJ): 729.811, Decrement - blocks : 16.22 %, Distance : -17.36 %, Force : -15.81 %
+  Row : 197, blocks : 77, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 87.335, force blocks (MJ): 604.340, Decrement - blocks : 17.20 %, Distance : -19.01 %, Force : -17.19 %
+  Row : 198, blocks : 63, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 69.001, force blocks (MJ): 490.479, Decrement - blocks : 18.18 %, Distance : -20.99 %, Force : -18.84 %
+  Row : 199, blocks : 50, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 69.005, force blocks (MJ): 388.300, Decrement - blocks : 20.63 %, Distance : 0.01 %, Force : -20.83 %
+  Row : 200, blocks : 38, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 52.827, force blocks (MJ): 297.876, Decrement - blocks : 24.00 %, Distance : -23.44 %, Force : -23.29 %
+  Row : 201, blocks : 28, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 38.809, force blocks (MJ): 219.276, Decrement - blocks : 26.32 %, Distance : -26.54 %, Force : -26.39 %
+  Row : 202, blocks : 20, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 26.948, force blocks (MJ): 152.572, Decrement - blocks : 28.57 %, Distance : -30.56 %, Force : -30.42 %
+  Row : 203, blocks : 13, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 17.245, force blocks (MJ): 97.837, Decrement - blocks : 35.00 %, Distance : -36.01 %, Force : -35.88 %
+  Row : 204, blocks : 7, ramp inclination : 0.00, Length ramp : 0.00, distance blocks Km : 9.700, force blocks (MJ): 55.140, Decrement - blocks : 46.15 %, Distance : -43.75 %, Force : -43.64 %
+Blocks per level : 8794, distance blocks per level : 10061379.5643616, force blocks per level : 67149063808.9384, force blocks ramp per level : 62290788810.9726, % force ramp per level : 92.7649400864483, Total height : 145.55, rows : 205
+Decrement: Blocks per level : -51.02 %, distance blocks per level : -59.91 %, force blocks per level : -56.80 %
+No full course fits this iteration. Height: 145.550 m, remaining: 1.420 m, top side: 2.226 m.
+Total height: 145.55
+Total length : 954.7303, Total block distance : 942507904.084921, Total block force : 5983433860765.6, Total block force ramp : 4675521713951.54, % force ramp : 78.1411113208711
+=== PYRAMID COMPREHENSIVE ITERATION ANALYSIS ===
+Iter 1 | Heights: 0.00m -> 26.98m | Segment: 40.27m | Prog: N/A (Base) | Ratio to Full: 18.36 % | Vol: 1,184,970 m³ (45.58%) | Cum Vol: 45.58% | Mass: 2,346,804 t | Corner: (94.04, 26.98, -94.04)
+Iter 2 | Heights: 26.98m -> 47.57m | Segment: 30.74m | Prog: 0.763 | Ratio to Full: 14.01 % | Vol: 610,464 m³ (23.48%) | Cum Vol: 69.06% | Mass: 1,209,009 t | Corner: (77.90, 47.57, -77.90)
+Iter 3 | Heights: 47.57m -> 64.61m | Segment: 25.44m | Prog: 0.828 | Ratio to Full: 11.59 % | Vol: 346,764 m³ (13.34%) | Cum Vol: 82.40% | Mass: 686,757 t | Corner: (64.55, 64.61, -64.55)
+Iter 4 | Heights: 64.61m -> 78.10m | Segment: 20.14m | Prog: 0.792 | Ratio to Full: 9.18 % | Vol: 189,992 m³ (7.31%) | Cum Vol: 89.71% | Mass: 376,274 t | Corner: (53.97, 78.10, -53.97)
+Iter 5 | Heights: 78.10m -> 89.46m | Segment: 16.96m | Prog: 0.842 | Ratio to Full: 7.73 % | Vol: 111,738 m³ (4.30%) | Cum Vol: 94.01% | Mass: 221,294 t | Corner: (45.07, 89.46, -45.07)
+Iter 6 | Heights: 89.46m -> 98.69m | Segment: 13.78m | Prog: 0.813 | Ratio to Full: 6.28 % | Vol: 63,605 m³ (2.45%) | Cum Vol: 96.45% | Mass: 125,967 t | Corner: (37.84, 98.69, -37.84)
+Iter 7 | Heights: 98.69m -> 105.79m | Segment: 10.60m | Prog: 0.769 | Ratio to Full: 4.83 % | Vol: 34,972 m³ (1.35%) | Cum Vol: 97.80% | Mass: 69,262 t | Corner: (32.27, 105.79, -32.27)
+Iter 8 | Heights: 105.79m -> 111.47m | Segment: 8.48m | Prog: 0.800 | Ratio to Full: 3.86 % | Vol: 20,550 m³ (0.79%) | Cum Vol: 98.59% | Mass: 40,698 t | Corner: (27.82, 111.47, -27.82)
+Iter 9 | Heights: 111.47m -> 116.44m | Segment: 7.42m | Prog: 0.875 | Ratio to Full: 3.38 % | Vol: 13,334 m³ (0.51%) | Cum Vol: 99.10% | Mass: 26,407 t | Corner: (23.93, 116.44, -23.93)
+Iter 10 | Heights: 116.44m -> 119.99m | Segment: 5.30m | Prog: 0.714 | Ratio to Full: 2.42 % | Vol: 7,220 m³ (0.28%) | Cum Vol: 99.38% | Mass: 14,300 t | Corner: (21.14, 119.99, -21.14)
+Iter 11 | Heights: 119.99m -> 124.25m | Segment: 6.36m | Prog: 1.200 | Ratio to Full: 2.90 % | Vol: 6,479 m³ (0.25%) | Cum Vol: 99.63% | Mass: 12,831 t | Corner: (17.81, 124.25, -17.81)
+Iter 12 | Heights: 124.25m -> 145.55m | Segment: 31.80m | Prog: 5.000 | Ratio to Full: 14.49 % | Vol: 9,602 m³ (0.37%) | Cum Vol: 100.00% | Mass: 19,016 t | Corner: (1.11, 145.55, -1.11)
+Total Accumulated Edge Length: 217.27 m
+Sum of modeled frustum volumes: 2,599,687 m³
+=================================================
